@@ -14,7 +14,10 @@ Lab 3 for Mobile Information Systems. An upgrade of the Lab 2 recipe app with fa
 
 ## Screenshots
 
-
+<img width="1080" height="2400" alt="Screenshot_20261227_173905" src="https://github.com/user-attachments/assets/2c627e72-c2d7-4ba0-a73c-e32c3de64c16" />
+<img width="1080" height="2400" alt="Screenshot_20261227_173926" src="https://github.com/user-attachments/assets/7c6164cd-4829-4ebc-ad0e-616cf7c8eb08" />
+<img width="1080" height="2400" alt="Screenshot_20261227_173952" src="https://github.com/user-attachments/assets/89d70b5e-38d1-4a00-92c2-d3908359557b" />
+<img width="1080" height="2400" alt="Screenshot_20261227_181404" src="https://github.com/user-attachments/assets/f8131586-6153-449a-bdba-bb71d74cd6c9" />
 
 ## Structure
 
