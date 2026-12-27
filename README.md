@@ -14,9 +14,7 @@ Lab 3 for Mobile Information Systems. An upgrade of the Lab 2 recipe app with fa
 
 ## Screenshots
 
-<img src="screenshots/categories.png" width="250"> <img src="screenshots/meals.png" width="250"> <img src="screenshots/favorites.png" width="250">
 
-<img src="screenshots/recipe.png" width="250"> <img src="screenshots/random.png" width="250"> <img src="screenshots/notification.png" width="250">
 
 ## Structure
 
